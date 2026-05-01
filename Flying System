@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/minhquan18042012-dotcom/FlyingSystem/refs/heads/main/FlyingSystem"))()
